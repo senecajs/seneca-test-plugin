@@ -17,3 +17,5 @@ First entry of this change log. Earlier versions are on npm and in the git histo
 * The test checks the `bad_foo` error by `code` and `details` as well
   as by its message.
 * Removed `.travis.yml` (Node.js 8 and 10) and the `coveralls` script.
+* The repository has an `.nvmrc` that selects Node.js 24, the default
+  for Seneca repositories. CI still tests on Node.js 24 and 26.
