@@ -6,7 +6,7 @@
 [![npm version](https://img.shields.io/npm/v/@seneca/test-plugin.svg)](https://npmjs.com/package/@seneca/test-plugin)
 [![build](https://github.com/senecajs/seneca-test-plugin/actions/workflows/build.yml/badge.svg)](https://github.com/senecajs/seneca-test-plugin/actions/workflows/build.yml)
 [![Known Vulnerabilities](https://snyk.io/test/github/senecajs/seneca-test-plugin/badge.svg)](https://snyk.io/test/github/senecajs/seneca-test-plugin)
-[![Coverage Status](https://coveralls.io/repos/senecajs/seneca-test-plugin/badge.svg?branch=master&service=github)](https://coveralls.io/github/senecajs/seneca-test-plugin?branch=master)
+[![Coverage Status](https://coveralls.io/repos/senecajs/seneca-test-plugin/badge.svg?branch=main&service=github)](https://coveralls.io/github/senecajs/seneca-test-plugin?branch=main)
 
 | ![Voxgig](https://www.voxgig.com/res/img/vgt01r.png) | This open source module is sponsored and supported by [Voxgig](https://www.voxgig.com). |
 |---|---|
